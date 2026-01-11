@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Mother 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        color: #fff;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 45px;
+        border-radius: 25px;
+        text-align: center;
+        max-width: 650px;
+        box-shadow: 0 0 40px rgba(0,0,0,0.25);
+        animation: fadeIn 2s ease;
+        backdrop-filter: blur(10px);
+    }
+
+    h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+        animation: slideDown 1.5s ease;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+        margin-bottom: 25px;
+        animation: slideUp 1.5s ease;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.7;
+        animation: fadeInText 3s ease;
+    }
+
+    .heart {
+        font-size: 2.8rem;
+        margin-bottom: 15px;
+        animation: heartbeat 1.4s infinite;
+    }
+
+    .footer {
+        margin-top: 25px;
+        font-size: 1.1rem;
+        opacity: 0.95;
+    }
+
+    /* Floating hearts */
+    .floating-heart {
+        position: absolute;
+        font-size: 1.8rem;
+        animation: floatUp 6s linear infinite;
+        opacity: 0.7;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.85); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes slideDown {
+        from { transform: translateY(-40px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes slideUp {
+        from { transform: translateY(40px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeInText {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes heartbeat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+    }
+
+    @keyframes floatUp {
+        from {
+            transform: translateY(100vh);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(-10vh);
+            opacity: 1;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<div class="floating-heart" style="left:10%; animation-delay:0s;">💖</div>
+<div class="floating-heart" style="left:30%; animation-delay:1s;">🌸</div>
+<div class="floating-heart" style="left:50%; animation-delay:2s;">💗</div>
+<div class="floating-heart" style="left:70%; animation-delay:3s;">🌷</div>
+<div class="floating-heart" style="left:90%; animation-delay:4s;">💞</div>
+
+<div class="card">
+    <div class="heart">💖</div>
+    <h1>To My Mother</h1>
+    <h2>The Heart of My Life 🌸</h2>
+
+    <p>
+        Mom, no words will ever be enough to describe what you mean to me.  
+        You are my strength when I feel weak, my comfort when I feel lost,  
+        and my greatest blessing every single day.  
+        <br><br>
+        Your love is the quiet force that has shaped my life,  
+        your sacrifices are the reason I dream bigger,  
+        and your smile is the peace my heart always searches for.  
+        <br><br>
+        Thank you for loving me endlessly, believing in me unconditionally,  
+        and standing by me even when I didn’t deserve it.  
+        I am who I am today because of you 💐
+    </p>
+
+    <div class="footer">
+        With all my love,<br>
+        ❤️ Your Child ❤️
+    </div>
+</div>
+
+</body>
+</html>
